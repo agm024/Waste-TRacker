@@ -323,7 +323,7 @@ export default function DashboardPage() {
       <header className="bg-emerald-950 text-white border-b border-emerald-900">
         <div className="max-w-7xl mx-auto px-4 py-3.5 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
           <div>
-            <h1 className="text-lg font-bold tracking-tight">Plastic Waste Tracker</h1>
+            <h1 className="text-lg font-bold tracking-tight">ReTrace</h1>
             <p className="text-emerald-300 text-xs">
               Verifiable Digital Chain of Custody &amp; Mass Balance Validation
             </p>

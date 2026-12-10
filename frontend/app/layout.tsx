@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Plastic Waste Tracker",
-  description: "Don't just track plastic collected. Track where it goes.",
+  title: "ReTrace",
+  description: "Verifiable Digital Chain of Custody & Mass Balance Validation",
 };
 
 export default function RootLayout({

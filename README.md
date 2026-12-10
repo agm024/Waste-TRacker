@@ -1,4 +1,4 @@
-# Plastic Waste Tracker
+# ReTrace
 
 > **Don't just track plastic collected. Track where it goes.**
 
